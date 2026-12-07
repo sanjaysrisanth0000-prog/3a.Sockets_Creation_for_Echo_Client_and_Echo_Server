@@ -42,7 +42,8 @@ server:
 <img width="1917" height="1078" alt="Screenshot 2026-11-25 091218" src="https://github.com/user-attachments/assets/64c709fb-2717-4a05-9c37-38cf33a4d607" />
 
 client:
-<img width="2" height="5" alt="image" src="https://github.com/user-attachments/assets/5f4f275a-fa08-40a9-b9e7-029af213b9f8" />
+<img width="525" height="205" alt="Screenshot 2026-12-07 132126" src="https://github.com/user-attachments/assets/b8723a09-14fa-42ba-ad9f-e999c948b30f" />
+
 
 
 ## RESULT
