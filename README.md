@@ -42,7 +42,8 @@ server:
 <img width="1917" height="1078" alt="Screenshot 2026-11-25 091218" src="https://github.com/user-attachments/assets/64c709fb-2717-4a05-9c37-38cf33a4d607" />
 
 client:
-<img width="1917" height="1077" alt="Screenshot 2026-11-25 091205" src="https://github.com/user-attachments/assets/46ca348e-cb8d-4cb2-94e8-4970bc1c7b0a" />
+<img width="2" height="5" alt="image" src="https://github.com/user-attachments/assets/5f4f275a-fa08-40a9-b9e7-029af213b9f8" />
+
 
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
